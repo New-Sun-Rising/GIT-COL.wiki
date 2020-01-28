@@ -10,6 +10,8 @@ Insights has dashboard and views to create reports and visualization
 * Can create any amount of dashboard
 * Currently Static but can be embedded
 * * Can add filters start with configuring filters(funnel next to view) 
+* Dashboards have url to view just that dashboard
+* Orgs can have own dashboards, or multiple people can access
 
 Can be added to report. can then have the report created based on dashboard
 Can not save dashboards to other dashboards, must go into outcome insights.
