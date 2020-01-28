@@ -5,6 +5,11 @@
 -Organizes information based on the Theory of Change.
 Each Theory is attached to indicators, can be set up for an individual organization or a group/place-based indicators (city/state, etc)
 *does it really change indicators? This will help with it.
+* How do we work together in more sophisticated ways
+* research on Data use and behaviors on intermediaries and grassroots level. What tech is out there, evaluation of CRMs and impact measurement products, etc.
+* more CRM forward, visualization off of that. SoPact views it from the org from impact measurement.Sopact offers end user support.
+* allows individual and collective portfolio management, aligned with UNSDG's.
+*  Funded by Forbes Fund, Google, and Pgh Foundation
 
 Theory of change= Logic Model
 
