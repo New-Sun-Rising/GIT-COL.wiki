@@ -10,4 +10,5 @@
 * *if you are in profile of the investment, you can look at the impact scorecard that investment selected unsdgs, and how they are doing with a target and difference/delta
 * *Will then show trending data over time
 * * only for the current user on individual investment
+* can set baselines and targets
 
