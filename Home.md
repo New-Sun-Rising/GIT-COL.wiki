@@ -10,6 +10,8 @@ Each Theory is attached to indicators, can be set up for an individual organizat
 * more CRM forward, visualization off of that. SoPact views it from the org from impact measurement.Sopact offers end user support.
 * allows individual and collective portfolio management, aligned with UNSDG's.
 *  Funded by Forbes Fund, Google, and Pgh Foundation
+* Broader conversation, own impact cloud, can it managed in permissions? Associate all our data. We need away to serve NSR but need a way to show impact through collectives.
+* more than one instance, pricing structure, etc. 
 
 Theory of change= Logic Model
 
