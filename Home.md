@@ -5,3 +5,5 @@
 -Organizes information based on the Theory of Change.
 Each Theory is attached to indicators, can be set up for an individual organization or a group/place-based indicators (city/state, etc)
 
+Theory of change= Logic Model
+
